@@ -32,7 +32,13 @@ python passguard.py
 
 ## Ethical Use
 
-This project is intended for educational purposes only. Test only passwords you own or have permission to evaluate. Never share or upload real passwords.
+## Ethical Use
+
+Scanning or attacking systems that you do not own or do not have written permission to test is illegal.
+
+This project is designed to run on your own machine for educational purposes only.
+
+Never print, store, or share real passwords.
 
 ## Author
 
