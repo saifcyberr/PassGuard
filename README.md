@@ -43,3 +43,20 @@ Never print, store, or share real passwords.
 ## Author
 
 MD Saif
+
+## Week 2 – Entropy and Common Password Detection
+
+### New Features
+- Estimates password entropy in bits.
+- Detects common passwords and words.
+- Identifies keyboard and number sequences.
+- Detects repeated characters.
+- Identifies year patterns (1900–2099).
+- Reduces the password score when predictable patterns are detected.
+- Includes automated tests using pytest.
+
+### Testing
+Run tests with:
+
+```bash
+python -m pytest -v
